@@ -1,36 +1,35 @@
-# Data
 There are 3 `json` files that store the data for Food Flex.
 - `daily_data.json`
 - `scoreboard.json`
 - `quotes.json`
 
-## `daily_data.json`
+# `daily_data.json`
 This stores 3 lists:
 - `submissions` _int_ 
 - `votes` _int_
 - `voters` _int_
 
-### `submissions`
+## `submissions`
 Stores the IDs of the users who have submitted.
 
-### `votes`
+## `votes`
 Stores the number of votes for each submission. The index of the vote matches the index of the users ID in `submissions`.
 
-### `voters`
+## `voters`
 Stores the IDs of the users who have voted.
 
-## `scoreboard.json`
+# `scoreboard.json`
 This stores 2 lists:
 - `users` _int_
 - `score` _int_
 
-### `users`
+## `users`
 Stores the IDs of users who have participated in food flex, and won at least once.
 
-### `score`
+## `score`
 Stores the number of wins for each user. The index of the score matches the index of the users ID in `users`
 
-## `quotes.json`
+# `quotes.json`
 Stores the quotes the bot says. Contains 2 lists of quotes:
 - `nice` _str_
 - `rude` _str_
