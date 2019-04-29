@@ -1,5 +1,3 @@
-# Bot Commands
-
 The bot prefix is `flex:`. Any of the following will work, as long as there is no space between the first command and the prefix.
 
 ## Commands
