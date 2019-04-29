@@ -69,7 +69,7 @@ Arguments:
 
 _Only the user with the `admin_id` in `data/config.json` can use this._
 
-#### `force_json_dump <json_file>
+#### `force_json_dump <json_file>`
 Save the data to the corresponding json file.
 Arguments:
 - data for daily data
