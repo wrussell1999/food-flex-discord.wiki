@@ -1,1 +1,1 @@
-![Example](https://bit.ly/2IS6QXg)
+Find me on [Twitter](https://twitter.com/WilliamR__)
