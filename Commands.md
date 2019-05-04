@@ -25,6 +25,11 @@ Returns the scoreboard.
 Forces the submission period to start.
 
 _Only the user with the `admin_id` in `data/config.json` can use this._
+
+### `close_submissions`
+Pauses submissions, and prevents users from posting into `#submissions`.
+
+_Only the user with the `admin_id` in `data/config.json` can use this._
 ### `voting`
 Forces the voting period to start.
 
